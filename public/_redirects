@@ -1,0 +1,2 @@
+/panel-encargadas https://panel-la-splendida.vercel.app/panel-encargadas/ 200!
+/panel-encargadas/* https://panel-la-splendida.vercel.app/panel-encargadas/:splat 200!
